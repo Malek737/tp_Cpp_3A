@@ -11,7 +11,7 @@ private:
    std::string nom_;
  std::string prenom_;
  std::string id_;
-   std::vector<int > livre_empruntés_;
+   std::vector<int> livre_empruntés_;
 };
 
 
