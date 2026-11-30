@@ -10,3 +10,14 @@ void Lecteur::ajouterLivre(int ISBN_livre) {
 std::string Lecteur::get_id() const {
     return id_;
 }
+std::string Lecteur::getNom() const { 
+    return nom_; 
+}
+std::string Lecteur::getPrenom() const { 
+    return prenom_;
+ }
+std::string Lecteur::get_id() const { 
+    return id_;
+ }
+
+ 

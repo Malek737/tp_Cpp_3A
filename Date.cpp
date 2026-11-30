@@ -1,17 +1,19 @@
 #include "Date.h"
 using namespace std;
 
-Date::Date(int& j, int& m, int& a){
-    if(!(0<=j && j<=31) || (j>29 && m==2)){
-        cout  <<"jour  invalide" << endl;
-
-    } 
-    if(!(0<=m && m<=12)){
-        cout <<"mois  invalide" << endl;
-
+Date::Date(int jour, int mois, int annee): jour_(jour), mois_(mois), annee_(annee)
+ {
+    if (!estValide()) {
+        cout << "Date invalide : ";
+        afficher();
+        cout << endl;
     }
-    jour=j;
-    mois=m;
-    année=a;
+}
+ 
 
+bool Date::estValide()  {
+    if (annee_ <= 0) return false;
+    if (mois_ < 1 || mois_ > 12) return false;
+    /*if (jour_ < 1 || jour_ > JourEstDansMois(mois_, annee_)) return false;*/
+    return true;
 }

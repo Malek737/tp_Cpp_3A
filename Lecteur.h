@@ -6,7 +6,12 @@ class Lecteur {
 public:
    Lecteur(const std::string& nom, const std::string& prenom, const std::string& id);
    void ajouterLivre(int ISBN_livre);
+   
    std::string get_id() const;
+    std::string getNom() const;
+    std::string getPrenom() const;
+    std::string get_id() const;
+    std::vector<int> getLivresEmpruntes() ;
 private:
    std::string nom_;
  std::string prenom_;
