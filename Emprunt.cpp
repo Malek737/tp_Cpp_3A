@@ -15,3 +15,8 @@ int Emprunt::getISBNLivre() const {
 Date Emprunt::getDateEmprunt() const {
     return date_emprunt_;
 }
+void Emprunt::afficher()  {
+    std::cout << "Emprunt : lecteur " << id_emprunteur_ << ", livre " << ISBN_livre_ << ", le ";
+    date_emprunt_.afficher();
+    std::cout << std::endl;
+}

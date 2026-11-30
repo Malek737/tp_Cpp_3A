@@ -10,6 +10,7 @@ public:
    std::string getIdEmprunteur() const;
    int getISBNLivre() const;
    Date getDateEmprunt() const;
+   void afficher();
 private:
    std::string id_emprunteur_;
    int ISBN_livre_;
