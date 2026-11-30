@@ -3,6 +3,7 @@
 
 #include <string>
 #include "Date.h"
+#include <string>
 
 class Auteur {
 public:

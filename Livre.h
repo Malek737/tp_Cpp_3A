@@ -5,11 +5,12 @@
 #include <vector>
 #include "Date.h"
 #include "Auteur.h"
+#include <string>
 
 class Livre {
 public:
-    Livre(const std::string& titre, const Auteur& auteur, const std::string& langue,
-          const std::string& genre, const Date& Publish_date, int ISBN);
+    Livre(const std::string titre, const Auteur auteur, const std::string langue,
+          const std::string genre, const Date Publish_date, int ISBN);
 
     std::string getTitre() const;
     Auteur getAuteur() const;

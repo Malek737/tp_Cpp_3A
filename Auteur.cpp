@@ -1,5 +1,6 @@
 #include "Auteur.h"
 #include <iostream>
+#include <string>
 
 Auteur::Auteur(int id, const std::string& nom, const std::string& prenom, const Date& date_naissance)
     : id_(id), nom_(nom), prenom_(prenom), date_naissance_(date_naissance) {}

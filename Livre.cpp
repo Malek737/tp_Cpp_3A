@@ -1,8 +1,9 @@
 #include "Livre.h"
 #include <iostream>
+#include <string>
 
-Livre::Livre(const std::string& titre, const Auteur& auteur, const std::string& langue,
-    const std::string& genre, const Date& Publish_date, int ISBN)
+Livre::Livre(const std::string titre, const Auteur auteur, const std::string langue,
+    const std::string genre, const Date Publish_date, int ISBN)
     : titre_(titre), auteur_(auteur), langue_(langue), genre_(genre), Publish_date_(Publish_date),
     ISBN_(ISBN), est_emprunte_(false) {}
 

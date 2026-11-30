@@ -1,5 +1,6 @@
 #ifndef BIBLIOTHEQUE_H
 #define BIBLIOTHEQUE_H
+#include <string>
 
 
 #include "Livre.h"

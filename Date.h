@@ -5,7 +5,7 @@
 
 class Date {
 public:
-    Date(int& jour, int& mois ,int& annee);
+    Date(int jour, int mois ,int annee);
     int getJour() const;
     int getMois() const;
     int getAnnee() const;
